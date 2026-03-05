@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CoveraLL Homes</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(135deg, #1f2937, #111827);
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+text-align: center;
+}
+
+.container {
+max-width: 600px;
+}
+
+h1 {
+font-size: 48px;
+margin-bottom: 10px;
+}
+
+p {
+font-size: 20px;
+opacity: 0.85;
+margin: 10px 0;
+}
+
+.logo {
+font-size: 22px;
+letter-spacing: 2px;
+margin-bottom: 20px;
+opacity: 0.7;
+}
+
+.phone {
+margin-top: 25px;
+font-size: 22px;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<div class="logo">TEXT</div>
+<h1>🚧</h1>
+<p>Our website is currently being built.</p>
+<p>Please check back soon.</p>
+
+<div class="phone">
+PNHR
+</div>
+</div>
+
+
+</body>
+</html>
